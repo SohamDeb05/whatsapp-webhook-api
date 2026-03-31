@@ -1,0 +1,20 @@
+{
+  "name": "whatsapp-webhook-api",
+  "version": "1.0.0",
+  "description": "Express REST API for simulated WhatsApp webhook messages",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "express",
+    "webhook",
+    "rest-api",
+    "whatsapp"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
